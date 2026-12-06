@@ -25,8 +25,8 @@ print(pi)
 print(type(pi))
 
 # Bai tập tìm 2 số khi biết tổng và hiệu
-sum1 = int(input("Nhập tổng a + b : "))
-sub1 = int(input("Nhập hiệu a - b : "))
+sum1 = float(input("Nhập tổng a + b : "))
+sub1 = float(input("Nhập hiệu a - b : "))
 
 a = (sum1 + sub1) / 2
 b = (sum1 - sub1) / 2
@@ -34,8 +34,8 @@ b = (sum1 - sub1) / 2
 print(f' Số lớn : {a} - Số bé : {b}')
 
 # Bài tập 2 : Tìm 2 số khi biết tổng và tỉ số4
-sum2 = int(input("Nhập tổng c + d : "))
-div2 = int(input("Nhập tỉ số c / d : "))
+sum2 = float(input("Nhập tổng c + d : "))
+div2 = float(input("Nhập tỉ số c / d : "))
 
 d = sum2 / (div2 + 1 )
 c = sum2 - d
