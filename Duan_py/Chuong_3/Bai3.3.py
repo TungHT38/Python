@@ -34,7 +34,7 @@
 #         print(f'{j} * {i} = {i * j}', end = "\t")
 #     print()
 
-# Bài tập tính 1 giai thừa bất kì - bài tập bổ tro
+# Bài tập tính 1 giai thừa bất kì - bài tập bổ trợ cho bài tập tính tổng giai thừa phía dưới
 n = int(input("Nhập vào giá trị cần tính giai thừa : "))
 x = 1
 
