@@ -26,18 +26,50 @@
 # else :
 #     print("Chưa đủ tuổi lái xe")
 
-# Bài toán đánh giá điểm
-diemm = float(input("Nhập điểm trên thang điểm 10 : "))
+# # Bài toán đánh giá điểm
+# diemm = float(input("Nhập điểm trên thang điểm 10 : "))
+#
+# if diemm > 10 :
+#     print(diemm, "không nằm trong thang chấm điểm")
+# elif diemm > 9 :
+#     print("xuất sắc")
+# elif diemm > 8 :
+#     print("Giỏi")
+# elif diemm > 6.5 :
+#     print("Khá")
+# elif diemm > 5 :
+#     print("Trung bình")
+# else :
+#     print("Yếu")
 
-if diemm > 10 :
-    print(diemm, "không nằm trong thang chấm điểm")
-elif diemm > 9 :
-    print("xuất sắc")
-elif diemm > 8 :
-    print("Giỏi")
-elif diemm > 6.5 :
-    print("Khá")
-elif diemm > 5 :
-    print("Trung bình")
+# # Bài tập phân loại kích thước sản phẩm
+# kich_thuoc = float(input("Nhập kích thước sản phầm (mm) : "))
+#
+# if kich_thuoc >= 100 :
+#     print("Loại A - Lớn")
+# elif kich_thuoc >=50 :
+#     print("Loại B - Vừa")
+# elif kich_thuoc >=20 :
+#     print("Loại C - Nhỏ")
+# else :
+#     print("NG - Quá nhỏ")
+
+# Bài tập tính chỉ số BMI
+chieu_cao = float(input("Nhập chiều cao (m) : "))
+can_nang = float(input("Nhập cân nặng (kg) : "))
+BMI = can_nang / (chieu_cao*chieu_cao)
+
+if BMI < 15 :
+    print("Quá gầy")
+elif 15 <= BMI <= 16 :
+    print("Gầy")
+elif 16 <= BMI <= 18.5 :
+    print("Hơi gầy")
+elif 18.5 <=BMI <= 25 :
+    print("Bình thường")
+elif 25 <= BMI <= 30 :
+    print("Hơi béo")
+elif 30 <= BMI <= 35 :
+    print("Béo")
 else :
-    print("Yếu")
+    print("Quá béo")
