@@ -34,14 +34,14 @@
 #         print(f'{j} * {i} = {i * j}', end = "\t")
 #     print()
 
-# Bài tập tính 1 giai thừa bất kì - bài tập bổ trợ cho bài tập tính tổng giai thừa phía dưới
-n = int(input("Nhập vào giá trị cần tính giai thừa : "))
-x = 1
-
-for i in range(1, n+1) :
-    x *= i
-
-print("Giá trị cần tìm là ", x)
+# # Bài tập tính 1 giai thừa bất kì - bài tập bổ trợ cho bài tập tính tổng giai thừa phía dưới
+# n = int(input("Nhập vào giá trị cần tính giai thừa : "))
+# x = 1
+#
+# for i in range(1, n+1) :
+#     x *= i
+#
+# print("Giá trị cần tìm là ", x)
 
 
 # Bài tập vận dụng tính tổng giai thừa
@@ -55,15 +55,13 @@ print("Giá trị cần tìm là ", x)
 # print("Tổng cần tìm là : ", sum)
 
 # Bài tập vận dụng tính tổng giai thừa cách 2
-# sum = 0
-# b = int(input("Nhập giá trị giai thừa cần tính tổng : "))
-#
-# for i in range(1, b + 1) :
-#     giai_thua = 1
-#     for j in range(1, i+1) :
-#         giai_thua *= j
-#     sum += giai_thua
-#
-# print("Tổng là : ", sum)
+sum = 0
+b = int(input("Nhập giá trị giai thừa cần tính tổng : "))
 
+for i in range(1, b + 1) :
+    gt = 1
+    for j in range(1, i+1) :
+        gt *= j
+    sum += gt
 
+print("Tổng là : ", sum)
