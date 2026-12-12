@@ -29,17 +29,24 @@ while True :
         edit = input("Nhập mã Gen cần chỉnh sửa : ")
         for i in csdl.keys() :
             if edit == i :
-                pass
+                a = input("Họ và tên : ")
+                b = input("Bộ phận  : ")
+                csdl.setdefault(i, {'ten' : a, 'bo_phan' : b})
+
             else :
                 print("Mã GEN không tồn tại")
                 break
 
     if option == 4 :
-        delete = input("Nhập mã GEN cần xóa : ")
-        for i in csdl.keys() :
-            if delete == i :
-                pass
-            else :
+        delete = input("Nhập mã Gen muốn xóa : ")
+        for i,x in csdl.items():
+            if delete == i:
+                a = csdl[delete]['ten']
+                b = csdl[delete]['bo_phan']
+                c = csdl.pop(delete)
+                print(f"Đã xóa nhân viên : {a} ở bộ phận {b}")
+
+            else:
                 print("Mã GEN không tồn tại")
                 break
 

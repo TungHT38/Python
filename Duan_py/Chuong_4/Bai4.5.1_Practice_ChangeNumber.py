@@ -29,10 +29,23 @@ don_vi = {
 a = n // 10
 b = n % 10
 
-for i in don_vi.keys() :
-    if b == i:
-        for j in chuc.keys() :
-            if a == j :
-                print(n, "->", chuc[j], don_vi[i])
-                break
-
+while n != 14 and n != 4 and n !=1 and n != 0 and n != 11 and n != 5 :
+    for i in don_vi.keys() :
+        if b == i:
+            for j in chuc.keys() :
+                if a == j :
+                    print(n, "->", chuc[j], don_vi[i])
+                    break
+else :
+    if n == 14 :
+        print(n, "-> Mười bốn ")
+    elif n == 4 :
+        print(n, "-> Bốn ")
+    elif n == 1 :
+        print(n, "-> Một")
+    elif n == 0 :
+        print(n, "-> Không")
+    elif n == 11 :
+        print(n, "-> Mười một")
+    elif n == 5 :
+        print(n, "-> Năm")
