@@ -5,50 +5,60 @@ csdl = {
 
 
 while True :
-    print("1. Hiển thị CSDL", end='\t')
-    print("2. Thêm CSDL", end='\t')
-    print("3. Sửa CSDL", end='\t')
-    print("4. Xóa CSDL", end='\t')
-    print("5. Thoát", end='\n')
-    option = int(input("Choose option 1-5 : "))
+    print()
+    print("======= Quản lý nhân sự ======")
+    print("1. Hiển thị CSDL")
+    print("2. Thêm CSDL")
+    print("3. Sửa CSDL")
+    print("4. Xóa CSDL")
+    print("5. Thoát")
+    chon = int(input("Choose option 1-5 : "))
 
-    if option == 1 :
-        for i in csdl.values() :
-            print(i)
+    if chon == 1 :
+        print(f'{'Mã GEN':<10} {'Họ và tên':<20} {'Bộ phận':10}')
+        print('-'*40)
+        for gen, info in csdl.items() :
+            print(f'{gen:<10} {info['ten']:<20} {info['bo_phan']}')
 
-    if option == 2 :
-        add = input("Nhập mã GEN muốn thêm mới : ")
-        for i in csdl.keys() :
-            if add == i :
-                print("Mã Gen đã tồn tại")
-                break
-            else :
-                pass
+    elif chon == 2 :
+        them = input("Nhập mã GEN muốn thêm : ").strip()
+        while not them :
+            print("❌ Không được để trống! Vui lòng nhập lại")
+            them = input("Nhập mã GEN muốn thêm : ").strip()
 
-    if option == 3 :
-        edit = input("Nhập mã Gen cần chỉnh sửa : ")
-        for i in csdl.keys() :
-            if edit == i :
-                a = input("Họ và tên : ")
-                b = input("Bộ phận  : ")
-                csdl.setdefault(i, {'ten' : a, 'bo_phan' : b})
+        if them in csdl.keys() :
+            print(f"❌ Mã GEN {them} đã tồn tại!")
+        else :
+            ten = input("Họ và tên : ").strip()
+            while not ten :
+                print("❌ Không được để trống! Vui lòng nhập lại")
+                ten = input("Họ và tên : ").strip()
 
-            else :
-                print("Mã GEN không tồn tại")
-                break
+            bp = input("Bộ phận : ").strip()
+            while not bo_phan :
+                print("❌ Không được để trống! Vui lòng nhập lại")
+                bp = input("Bộ phận : ").strip()
 
-    if option == 4 :
-        delete = input("Nhập mã Gen muốn xóa : ")
-        for i,x in csdl.items():
-            if delete == i:
-                a = csdl[delete]['ten']
-                b = csdl[delete]['bo_phan']
-                c = csdl.pop(delete)
-                print(f"Đã xóa nhân viên : {a} ở bộ phận {b}")
+            csdl[them] = {'ten' : ten, 'bo_phan' : bp}
+            # csdl.setdefault(them, {'ten' : ten, 'bo_phan' : bo_phan})     // Hàm Setdefault không ghi đè trong trường hợp đã tồn tại
+            print("✅ Dữ liệu đã được thêm thành công")
 
-            else:
-                print("Mã GEN không tồn tại")
-                break
+    elif chon == 3 :
+        sua = input("Nhập mã GEN cần chỉnh sửa : ").strip()
+        if sua not in csdl.keys() :
+            print("❌ Mã GEN không có sẵn trong CSDL!")
+        else :
+            ten = input("Họ và tên : ")
+            bo_phan = input("Bộ phận : ")
+            print()
 
-    elif option == 5 :
+    elif chon == 4 :
+        pass
+
+    elif chon == 5 :
+        print("Kết thúc chương trình")
         break
+
+    else :
+        print("Lựa chọn không hợp lệ ! Mời chọn lại")
+
